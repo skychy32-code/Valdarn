@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 650">
+<defs>
+ <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#28241d"/><stop offset="1" stop-color="#171713"/></linearGradient>
+ <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#b99b65" stroke-opacity=".09" stroke-width="1"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<rect width="1100" height="650" rx="18" fill="url(#sea)"/>
+<rect width="1100" height="650" rx="18" fill="url(#grid)"/>
+<g fill="#706044" stroke="#c7a66a" stroke-width="3" stroke-linejoin="round">
+ <path d="M105 155l80-52 86 18 39 49-18 55 31 50-47 54-77-12-41 38-72-30-31-79z"/>
+ <path d="M365 95l70-35 105 28 36 60-26 54 44 48-40 63-90-4-54 38-67-48-25-79 34-51z"/>
+ <path d="M700 130l72-54 95 25 61 59-17 66 38 50-54 53-91-12-56 38-63-46-22-89z"/>
+ <path d="M865 430l45-20 53 18 22 44-39 33-61-11-31-31z"/>
+</g>
+<g fill="#c7a66a" font-family="Georgia,serif" font-size="23" text-anchor="middle">
+ <text x="205" y="225">Земли людей</text><text x="490" y="190">Леса эльфов</text>
+ <text x="810" y="220">Земли Орды</text><text x="925" y="475">Остров мёртвых</text>
+</g>
+<g fill="none" stroke="#c7a66a" stroke-width="2" stroke-dasharray="7 8" opacity=".8">
+ <path d="M205 250Q345 330 490 220"/><path d="M490 225Q660 340 810 250"/>
+</g>
+<g fill="#e6d8bb" font-family="Arial,sans-serif" font-size="14" text-anchor="middle">
+ <text x="205" y="278">Имперские земли и зависимые дома</text>
+ <text x="490" y="245">Территории эльфов</text>
+ <text x="810" y="275">Карвианская империя орков</text>
+ <text x="925" y="505">Поверхность — подземелье</text>
+</g>
+<g stroke="#c7a66a" fill="none" stroke-width="2"><circle cx="550" cy="520" r="44"/><path d="M550 462v116M492 520h116"/></g>
+<text x="550" y="612" fill="#b5a994" font-family="Arial,sans-serif" font-size="13" text-anchor="middle">Условная схема известных земель. Не является точной географической картой.</text>
+</svg>
